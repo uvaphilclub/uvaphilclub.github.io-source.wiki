@@ -15,7 +15,9 @@ Deploying your changes with
 
 `gatsby build && gh-pages -d public -b main --repo https://github.com/uvaphilclub/uvaphilclub.github.io`
 
- which builds the production files and then uses gh-pages to push the built files to the deployment repository. Since the deployment repository is in the form `<organization_name>.github.io`, GitHub automatically uses GitHub actions to take the files and update the site, so you don't need to do anything.
+ which builds the production files and then uses gh-pages to push the built files to the deployment repository. Since the deployment repository is in the form `<organization_name>.github.io`, GitHub automatically uses GitHub actions to take the files and update the site, so you don't need to do anything. 
+
+Additionally, because the `npm run deploy` simply pushes the most recent production files from your machine, this means that the deployment repository can end up 'ahead' of the source code repository if you do not also push your changes to the source repository.
 
 # Authentication 
 The previous webmaster will add you to the uvaphilclub organization and give you permissions to push directly

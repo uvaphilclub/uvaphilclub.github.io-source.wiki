@@ -6,7 +6,7 @@ Content that changes each semester is queried from HyGraph instead of being hard
 # How is content queried?
 First a useState hook is created to store the fetched data.
 ```js
-const[currentEvents, setCurrentEvents] = useState([]);
+const [currentEvents, setCurrentEvents] = useState([]);
 const [currentSemester, setCurrentSemester] = useState('');
 ```
 

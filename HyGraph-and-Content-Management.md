@@ -1,5 +1,3 @@
-HyGraph tutorial
-
 # Overview 
 Content that changes each semester is queried from HyGraph instead of being hard coded into a page. The previous webmaster will add you to the HyGraph project where you will be able to add new content. 
 

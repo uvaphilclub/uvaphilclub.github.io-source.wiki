@@ -1,5 +1,3 @@
-This section explains the deployment workflow
-
 # Overview 
 There are two repositories for this site: 
 

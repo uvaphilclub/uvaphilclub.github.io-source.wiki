@@ -19,3 +19,6 @@ Deploying your changes with
 
 # Authentication 
 The previous webmaster will add you to the uvaphilclub organization and give you permissions to push directly
+
+# Trouble Shooting
+Sometimes the build system won't detect changes you make, resulting in your changes being visible on the dev build but not the production build. For example, this has happened when only editing global.scss. To force a complete rebuild, `npm run clean` to delete the current production build, then `npm run deploy` to build and push again.

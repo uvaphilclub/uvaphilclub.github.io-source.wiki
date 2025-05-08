@@ -1,7 +1,7 @@
 # Responsiveness 
 Throughout the site, there are places where there are multiple versions to display depending on what window size the viewer has. Make sure to test your changes for both desktop and mobile so that you don't forget to make changes for both. 
 
-Example: The tailwind class `hidden` makes this div hidden by default, then `md:flex` makes its display `flex` when the screen is md(a tailwind defined size) or above.
+Example: The tailwind class `hidden` makes this div hidden by default, then `md:flex` makes its display `flex` when the screen is `md`(a tailwind defined size) or above.
 ```js 
     <div className="hidden md:flex flex-col flex-wrap max-w-4xl mx-auto mt-12 pb-16 mb-16 font-['Lato']"> 
         <h1 className="text-6xl text-center mb-4">Read Our Newsletter</h1>
